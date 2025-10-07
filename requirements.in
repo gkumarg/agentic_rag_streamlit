@@ -1,0 +1,14 @@
+agno==2.0.0
+anthropic
+ddgs
+google-genai
+groq
+nest_asyncio
+ollama
+openai
+pgvector
+psycopg[binary]
+pypdf
+sqlalchemy
+streamlit
+python-docx
